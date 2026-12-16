@@ -143,7 +143,7 @@ HTML = """
             </p>
             <div class="actions">
                 <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
-                <a class="btn btn-secondary" href="https://github.com/mimisg130613-code" target="_blank" rel="noopener">Mi GitHub</a>
+                <a class="btn btn-secondary" href="https://github.com/mimisg130613" target="_blank" rel="noopener">Mi GitHub</a>
             </div>
         </div>
         <aside class="hero-card">
@@ -151,7 +151,7 @@ HTML = """
             <h2>Esteban Apolo</h2>
             <p>Estudiante y desarrollador en formación, con interés en web, DevOps y buenas prácticas.</p>
             <ul class="meta">
-                <li><strong>Usuario GitHub:</strong> mimisg130613-code</li>
+                <li><strong>Usuario GitHub:</strong> mimisg130613</li>
                 <li><strong>Enfoque:</strong> Aplicaciones web con Python</li>
                 <li><strong>Objetivo:</strong> Aprender, construir y mejorar cada día</li>
             </ul>
@@ -216,7 +216,7 @@ HTML = """
                 </p>
                 <p>
                     Puedes ver más de mi trabajo en
-                    <a href="https://github.com/mimisg130613-code" target="_blank" rel="noopener">github.com/mimisg130613-code</a>.
+                    <a href="https://github.com/mimisg130613" target="_blank" rel="noopener">github.com/mimisg130613</a>.
                 </p>
             </div>
             <div class="about-side">
@@ -238,13 +238,13 @@ HTML = """
         <div class="contact-box">
             <h2>¿Hacemos algo juntos?</h2>
             <p>Estoy abierto a seguir aprendiendo, colaborar y crear nuevos proyectos.</p>
-            <a class="btn btn-primary" href="https://github.com/mimisg130613-code" target="_blank" rel="noopener">Contactar por GitHub</a>
+            <a class="btn btn-primary" href="https://github.com/mimisg130613" target="_blank" rel="noopener">Contactar por GitHub</a>
         </div>
     </section>
 
     <footer>
         <p>© 2026 Esteban Apolo · Proyecto Flask + Docker + CI/CD</p>
-        <p>GitHub: <a href="https://github.com/mimisg130613-code" target="_blank" rel="noopener">mimisg130613-code</a></p>
+        <p>GitHub: <a href="https://github.com/" target="_blank" rel="noopener"></a></p>
     </footer>
 </body>
 </html>

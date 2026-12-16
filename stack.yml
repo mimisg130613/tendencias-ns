@@ -2,7 +2,7 @@
 
 services:
   Esteban:
-    image: ghcr.io/mimisg130613-code/trabajo-en-clase-tend:9692f256bb2a6c5b534125318e0bf8b2561cb633
+    image: ghcr.io/mimisg130613/trabajo-en-clase-tend:9692f256bb2a6c5b534125318e0bf8b2561cb633
     networks:
       - traefik-public
     deploy:

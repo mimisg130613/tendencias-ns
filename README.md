@@ -4,13 +4,13 @@ Proyecto Flask personalizado basado en una landing page, adaptado para prÃ¡cti
 
 ## Autor
 - **Nombre:** Esteban Apolo
-- **GitHub:** [mimisg130613-code](https://github.com/mimisg130613-code)
+- **GitHub:** [mimisg130613](https://github.com/mimisg130613)
 
 ## Cambios respecto al proyecto original
 - Landing rediseÃ±ada con identidad personal (nombre, estilo, secciones y contenido).
 - Paleta de colores y estructura visual diferentes.
 - Se agregÃ³ endpoint `/salud` para verificaciÃ³n rÃ¡pida.
-- Workflow de GitHub Actions actualizado para publicar imagen en GHCR con el usuario `mimisg130613-code`.
+- Workflow de GitHub Actions actualizado para publicar imagen en GHCR con el usuario `mimisg130613`.
 - Dockerfile y dependencias ajustados/limpiados.
 
 ## Ejecutar localmente
@@ -35,7 +35,7 @@ El workflow `.github/workflows/ci-cd-landing.yml`:
 - instala dependencias,
 - valida la sintaxis de `app.py`,
 - construye la imagen Docker,
-- publica la imagen en `ghcr.io/mimisg130613-code/trabajo-en-clase-tend`.
+- publica la imagen en `ghcr.io/mimisg130613/trabajo-en-clase-tend`.
 
 
 

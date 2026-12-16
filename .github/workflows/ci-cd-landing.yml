@@ -10,7 +10,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/mimisg130613-code/trabajo-en-clase-tend
+  IMAGE_NAME: ghcr.io/mimisg130613/trabajo-en-clase-tend
 
 jobs:
   build-and-push:
@@ -69,5 +69,5 @@ jobs:
           script: |
             echo "Desplegando los servicios"
             cd ~/python
-            docker pull ghcr.io/mimisg130613-code/trabajo-en-clase-ns:9692f256bb2a6c5b534125318e0bf8b2561cb633
+            docker pull ghcr.io/mimisg130613/trabajo-en-clase-ns:9692f256bb2a6c5b534125318e0bf8b2561cb633
             docker stack deploy -c stack.yml cuartoa
