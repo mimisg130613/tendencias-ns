@@ -1,15 +1,15 @@
-﻿# CI/CD Landing - Esteban Apolo
+﻿# CI/CD Landing - Noemi Soria
 
-Proyecto Flask personalizado basado en una landing page, adaptado para prÃ¡ctica de CI/CD.
+Proyecto Flask personalizado basado en una landing page, adaptado para práctica de CI/CD.
 
 ## Autor
-- **Nombre:** Esteban Apolo
+- **Nombre:** Noemi Soria
 - **GitHub:** [mimisg130613](https://github.com/mimisg130613)
 
 ## Cambios respecto al proyecto original
-- Landing rediseÃ±ada con identidad personal (nombre, estilo, secciones y contenido).
+- Landing rediseñada con identidad personal (nombre, estilo, secciones y contenido).
 - Paleta de colores y estructura visual diferentes.
-- Se agregÃ³ endpoint `/salud` para verificaciÃ³n rÃ¡pida.
+- Se agregó endpoint `/salud` para verificación rápida.
 - Workflow de GitHub Actions actualizado para publicar imagen en GHCR con el usuario `mimisg130613`.
 - Dockerfile y dependencias ajustados/limpiados.
 

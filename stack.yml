@@ -1,24 +1,24 @@
 ﻿version: "3.9"
 
 services:
-  Esteban:
-    image: ghcr.io/mimisg130613/trabajo-en-clase-tend:9692f256bb2a6c5b534125318e0bf8b2561cb633
+  noemi:
+    image: ghcr.io/mimisg130613/tendencias-ns:9692f256bb2a6c5b534125318e0bf8b2561cb633
     networks:
       - traefik-public
     deploy:
       replicas: 1
       labels:
         - "traefik.enable=true"
-        - "traefik.http.routers.Esteban.entrypoints=http"
-        - "traefik.http.routers.Esteban.rule=Host(`Esteban.byronrm.com`)"
-        - "traefik.http.middlewares.Esteban-https-redirect.redirectscheme.scheme=https"
-        - "traefik.http.routers.Esteban.middlewares=Esteban-https-redirect"
-        - "traefik.http.routers.Esteban-secure.entrypoints=https"
-        - "traefik.http.routers.Esteban-secure.rule=Host(`Esteban.byronrm.com`)"
-        - "traefik.http.routers.Esteban-secure.tls=true"
-        - "traefik.http.routers.Esteban-secure.tls.certresolver=http"
-        - "traefik.http.routers.Esteban-secure.service=Esteban"
-        - "traefik.http.services.Esteban.loadbalancer.server.port=5000"
+        - "traefik.http.routers.noemi.entrypoints=http"
+        - "traefik.http.routers.noemi.rule=Host(`noemi.byronrm.com`)"
+        - "traefik.http.middlewares.noemi-https-redirect.redirectscheme.scheme=https"
+        - "traefik.http.routers.noemi.middlewares=noemi-https-redirect"
+        - "traefik.http.routers.noemi-secure.entrypoints=https"
+        - "traefik.http.routers.noemi-secure.rule=Host(`noemi.byronrm.com`)"
+        - "traefik.http.routers.noemi-secure.tls=true"
+        - "traefik.http.routers.noemi-secure.tls.certresolver=http"
+        - "traefik.http.routers.noemi-secure.service=noemi"
+        - "traefik.http.services.noemi.loadbalancer.server.port=5000"
         - "traefik.docker.network=traefik-public"
 
 networks:

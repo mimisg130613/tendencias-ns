@@ -1,4 +1,5 @@
-﻿from flask import Flask, render_template_string
+﻿import os
+from flask import Flask, render_template_string
 
 app = Flask(__name__)
 
@@ -8,7 +9,7 @@ HTML = """
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Esteban | Portafolio Dev</title>
+    <title>Noemi | Portafolio Dev</title>
     <style>
         :root {
             --bg: #f4fbf9;
@@ -124,7 +125,7 @@ HTML = """
 </head>
 <body>
     <nav>
-        <div class="logo">Esteban<span>.dev</span></div>
+        <div class="logo">Noemi<span>.dev</span></div>
         <div class="nav-links">
             <a href="#inicio">Inicio</a>
             <a href="#servicios">Servicios</a>
@@ -136,7 +137,7 @@ HTML = """
     <header class="hero" id="inicio">
         <div>
             <div class="tag">Desarrollo web & automatización</div>
-            <h1>Hola, soy <span class="accent">Esteban Apolo</span> y creo soluciones digitales útiles.</h1>
+            <h1>Hola, soy <span class="accent">Noemi Soria</span> y creo soluciones digitales útiles.</h1>
             <p>
                 Diseño y desarrollo aplicaciones web claras, funcionales y fáciles de mantener.
                 Me enfoco en convertir ideas en productos digitales que aporten valor real.
@@ -147,11 +148,11 @@ HTML = """
             </div>
         </div>
         <aside class="hero-card">
-            <div class="avatar">EA</div>
-            <h2>Esteban Apolo</h2>
-            <p>Estudiante y desarrollador en formación, con interés en web, DevOps y buenas prácticas.</p>
+            <div class="avatar">NS</div>
+            <h2>Noemi Soria</h2>
+            <p>Estudiante y desarrolladora en formación, con interés en web, DevOps y buenas prácticas.</p>
             <ul class="meta">
-                <li><strong>Usuario GitHub:</strong> mimisg130613</li>
+                <li><strong>Usuario GitHub:</strong> mimisg130613-github</li>
                 <li><strong>Enfoque:</strong> Aplicaciones web con Python</li>
                 <li><strong>Objetivo:</strong> Aprender, construir y mejorar cada día</li>
             </ul>
@@ -211,12 +212,12 @@ HTML = """
             <div class="about-box">
                 <h2>Sobre mí</h2>
                 <p>
-                    Soy Esteban Apolo, un entusiasta de la tecnología que disfruta aprender construyendo.
+                    Soy Noemi Soria, una entusiasta de la tecnología que disfruta aprender construyendo.
                     Este proyecto es una versión personalizada de una landing page con enfoque en práctica de CI/CD.
                 </p>
                 <p>
                     Puedes ver más de mi trabajo en
-                    <a href="https://github.com/mimisg130613" target="_blank" rel="noopener">github.com/mimisg130613</a>.
+                    <a href="https://github.com/mimisg130613" target="_blank" rel="noopener">github.com/mimisg130613-github</a>.
                 </p>
             </div>
             <div class="about-side">
@@ -237,14 +238,14 @@ HTML = """
     <section class="contact" id="contacto">
         <div class="contact-box">
             <h2>¿Hacemos algo juntos?</h2>
-            <p>Estoy abierto a seguir aprendiendo, colaborar y crear nuevos proyectos.</p>
+            <p>Estoy abierta a seguir aprendiendo, colaborar y crear nuevos proyectos.</p>
             <a class="btn btn-primary" href="https://github.com/mimisg130613" target="_blank" rel="noopener">Contactar por GitHub</a>
         </div>
     </section>
 
     <footer>
-        <p>© 2026 Esteban Apolo · Proyecto Flask + Docker + CI/CD</p>
-        <p>GitHub: <a href="https://github.com/" target="_blank" rel="noopener"></a></p>
+        <p>© 2026 Noemi Soria · Proyecto Flask + Docker + CI/CD</p>
+        <p>GitHub: <a href="https://github.com/mimisg130613" target="_blank" rel="noopener">github.com/mimisg130613-github</a></p>
     </footer>
 </body>
 </html>
@@ -257,10 +258,9 @@ def home():
 
 @app.route("/salud")
 def health():
-    return {"status": "ok", "autor": "Esteban Apolo"}
+    return {"status": "ok", "autor": "Noemi Soria"}
 
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000, debug=True)
-
-
+    debug_mode = os.environ.get("FLASK_DEBUG", "false").lower() == "true"
+    app.run(host="0.0.0.0", port=5000, debug=debug_mode)

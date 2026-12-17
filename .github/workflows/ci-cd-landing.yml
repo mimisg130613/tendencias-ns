@@ -1,4 +1,4 @@
-﻿name: CI/CD Landing Esteban
+﻿name: CI/CD Landing Noemi
 
 on:
   push:
@@ -10,7 +10,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/mimisg130613/trabajo-en-clase-tend
+  IMAGE_NAME: ghcr.io/mimisg130613/tendencias-ns
 
 jobs:
   build-and-push:
@@ -33,7 +33,7 @@ jobs:
       - name: Verificar sintaxis de la app
         run: python -m compileall app.py
 
-      - name: Iniciar sesiÃ³n en GHCR
+      - name: Iniciar sesión en GHCR
         uses: docker/login-action@v3
         with:
           registry: ghcr.io
@@ -57,7 +57,7 @@ jobs:
           password: ${{ secrets.PASSWOR_USER }}
           port: ${{ secrets.VPS_PORT }}
           source: "Dockerfile,stack.yml"
-          target: "/home/${{secrets.VPS_USER}}/python"
+          target: "/home/${{ secrets.VPS_USER }}/python"
 
       - name: Desplegar servicios
         uses: appleboy/ssh-action@v1
@@ -69,5 +69,5 @@ jobs:
           script: |
             echo "Desplegando los servicios"
             cd ~/python
-            docker pull ghcr.io/mimisg130613/trabajo-en-clase-ns:9692f256bb2a6c5b534125318e0bf8b2561cb633
+            docker pull ${{ env.IMAGE_NAME }}:latest
             docker stack deploy -c stack.yml cuartoa
