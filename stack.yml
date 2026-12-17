@@ -2,7 +2,7 @@
 
 services:
   noemi:
-    image: ghcr.io/mimisg130613/tendencias-ns:9692f256bb2a6c5b534125318e0bf8b2561cb633
+    image: ghcr.io/mimisg130613/tendencias-ns:latest
     networks:
       - traefik-public
     deploy:
